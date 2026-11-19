@@ -1,0 +1,32 @@
+
+========================================
+ MULTIMODAL FAKE NEWS DETECTION
+          FINAL TEST RESULTS
+========================================
+
+Evaluation Date: 2026-11-03 22:01:57
+
+Dataset: Fakeddit v2.0
+Model: CNN + BiLSTM
+Test Samples: 2471
+
+Test Accuracy: 83.16%
+
+Classification Report:
+
+              precision    recall  f1-score   support
+
+     Class 0       0.82      0.91      0.86      1456
+     Class 1       0.85      0.72      0.78      1015
+
+    accuracy                           0.83      2471
+   macro avg       0.84      0.81      0.82      2471
+weighted avg       0.83      0.83      0.83      2471
+
+
+Confusion Matrix:
+
+[[1327  129]
+ [ 287  728]]
+
+========================================

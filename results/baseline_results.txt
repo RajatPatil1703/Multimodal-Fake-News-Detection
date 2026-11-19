@@ -1,0 +1,49 @@
+MULTIMODAL FAKE NEWS DETECTION
+BASELINE MODEL RESULTS
+
+Dataset:
+Fakeddit Multimodal Dataset
+
+Training Samples: 3688
+Validation Samples: 461
+Testing Samples: 461
+
+Architecture:
+Text Branch: Embedding + Bidirectional LSTM
+Image Branch: Convolutional Neural Network
+Fusion: Feature Concatenation
+Classifier: Fully Connected Neural Network
+
+Hardware:
+GPU: NVIDIA GeForce RTX 2050
+CUDA: 13.0
+Mixed Precision: Enabled
+
+Training:
+Epochs: 10
+Batch Size: 16
+Optimizer: Adam
+Learning Rate: 0.001
+
+Best Validation Accuracy: 78.52%
+Test Accuracy: 75.70%
+
+Classification Report:
+
+Class 0:
+Precision: 0.78
+Recall: 0.83
+F1-Score: 0.80
+
+Class 1:
+Precision: 0.72
+Recall: 0.65
+F1-Score: 0.68
+
+Macro F1-Score: 0.74
+Weighted F1-Score: 0.75
+
+Confusion Matrix:
+
+[[228, 48],
+ [64, 121]]

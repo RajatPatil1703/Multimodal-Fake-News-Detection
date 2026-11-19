@@ -1,0 +1,131 @@
+# ==========================================
+# Python
+# ==========================================
+__pycache__/
+*.py[cod]
+*.pyo
+
+# ==========================================
+# Virtual Environments
+# ==========================================
+venv/
+.venv/
+env/
+gpu_env/
+
+# ==========================================
+# IDE
+# ==========================================
+.vscode/
+.idea/
+
+# ==========================================
+# Secrets
+# ==========================================
+.env
+.env.*
+!.env.example
+
+# ==========================================
+# Logs and temporary files
+# ==========================================
+*.log
+logs/
+temp/
+tmp/
+
+# ==========================================
+# Cache
+# ==========================================
+.cache/
+cache/
+huggingface_cache/
+
+# ==========================================
+# Datasets
+# ==========================================
+dataset/
+datasets/
+data/
+
+# ==========================================
+# Model weights and binary files
+# ==========================================
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.h5
+*.ot
+*.safetensors
+*.pkl
+*.pickle
+
+# ==========================================
+# Model downloads and local model directories
+# ==========================================
+models/english_verification/
+models/recent_datasets/
+
+# ==========================================
+# Python / CUDA libraries
+# ==========================================
+*.dll
+*.lib
+
+# ==========================================
+# Jupyter
+# ==========================================
+.ipynb_checkpoints/
+
+# ==========================================
+# OS files
+# ==========================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==========================================
+# Experimental and intermediate results
+# ==========================================
+results/recent_datasets/
+
+# Training history and intermediate experiment data
+results/*history*.csv
+results/*predictions*.csv
+results/*fold*.csv
+
+# Temporary analysis outputs
+results/*mapping*.csv
+results/*quality*.csv
+results/*validation*.csv
+results/*features*.npz
+results/*manual_review*.csv
+results/*flagged*.csv
+
+# ==========================================
+# Experimental datasets and review artifacts
+# ==========================================
+results/*experimental*.csv
+results/*dataset*.csv
+results/*article*.csv
+results/*image*.csv
+results/*review*.csv
+
+# ==========================================
+# Project inspection files
+# ==========================================
+project_tree.txt
+project_structure.txt
+
+# ==========================================
+# Backup applications and development copies
+# ==========================================
+app_backup.py
+src/*backup*.py
+src/*_v1.py
+
+# ==========================================
+# Local project backups
+# ==========================================
+backup/

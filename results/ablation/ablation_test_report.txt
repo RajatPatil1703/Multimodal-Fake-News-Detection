@@ -1,0 +1,72 @@
+MULTIMODAL FAKE NEWS DETECTION - ABLATION STUDY
+Common Test Samples: 2471
+
+
+=======================================================
+Text-only BiLSTM
+=======================================================
+Accuracy: 82.56%
+Macro Precision: 0.8328
+Macro Recall: 0.8056
+Macro F1: 0.8134
+Weighted F1: 0.8219
+
+Classification Report:
+              precision    recall  f1-score   support
+
+   Fake News       0.81      0.92      0.86      1456
+   Real News       0.85      0.69      0.77      1015
+
+    accuracy                           0.83      2471
+   macro avg       0.83      0.81      0.81      2471
+weighted avg       0.83      0.83      0.82      2471
+
+Confusion Matrix:
+[[1336  120]
+ [ 311  704]]
+
+=======================================================
+Image-only CNN
+=======================================================
+Accuracy: 72.64%
+Macro Precision: 0.7446
+Macro Recall: 0.7473
+Macro F1: 0.7264
+Weighted F1: 0.7272
+
+Classification Report:
+              precision    recall  f1-score   support
+
+   Fake News       0.87      0.63      0.73      1456
+   Real News       0.62      0.86      0.72      1015
+
+    accuracy                           0.73      2471
+   macro avg       0.74      0.75      0.73      2471
+weighted avg       0.77      0.73      0.73      2471
+
+Confusion Matrix:
+[[918 538]
+ [138 877]]
+
+=======================================================
+Multimodal CNN + BiLSTM
+=======================================================
+Accuracy: 83.16%
+Macro Precision: 0.8358
+Macro Recall: 0.8143
+Macro F1: 0.8211
+Weighted F1: 0.8289
+
+Classification Report:
+              precision    recall  f1-score   support
+
+   Fake News       0.82      0.91      0.86      1456
+   Real News       0.85      0.72      0.78      1015
+
+    accuracy                           0.83      2471
+   macro avg       0.84      0.81      0.82      2471
+weighted avg       0.83      0.83      0.83      2471
+
+Confusion Matrix:
+[[1327  129]
+ [ 287  728]]

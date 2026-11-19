@@ -1,0 +1,10 @@
+{
+    "model": "DeBERTa-v3-base",
+    "training_samples": 16419,
+    "validation_samples": 2474,
+    "best_validation_loss": 0.2540188068174193,
+    "epochs_completed": 4,
+    "maximum_sequence_length": 128,
+    "trainable_transformer_layers": 4,
+    "test_dataset_used": false
+}
